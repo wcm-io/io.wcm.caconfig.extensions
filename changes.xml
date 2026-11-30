@@ -26,7 +26,7 @@
 
     <release version="1.12.2" date="not released">
       <action type="fix" dev="sseifert" issue="40">
-        CoreCompReferenceProviderDisabler: Switch from EventHandler for org/osgi/framework/BundleEvent/REGISTERED to org/osgi/framework/ServiceEvent/REGISTERED.
+        CoreCompReferenceProviderDisabler: Switch EventHandler from org/osgi/framework/BundleEvent/REGISTERED to org/osgi/framework/ServiceEvent/REGISTERED.
       </action>
     </release>
 
