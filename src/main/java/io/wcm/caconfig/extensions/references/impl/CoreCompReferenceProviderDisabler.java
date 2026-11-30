@@ -57,7 +57,7 @@ import org.osgi.service.metatype.annotations.ObjectClassDefinition;
 // There is not unit test for this class - it's too difficult in mock context.
 @Component(service = EventHandler.class, property = {
     EventConstants.EVENT_TOPIC + "=org/osgi/framework/BundleEvent/STARTED",
-    EventConstants.EVENT_TOPIC + "=org/osgi/framework/BundleEvent/REGISTERED"
+    EventConstants.EVENT_TOPIC + "=org/osgi/framework/ServiceEvent/REGISTERED"
 })
 @Designate(ocd = CoreCompReferenceProviderDisabler.Config.class)
 public class CoreCompReferenceProviderDisabler implements EventHandler {
