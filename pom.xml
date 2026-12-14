@@ -30,7 +30,7 @@
 
   <groupId>io.wcm</groupId>
   <artifactId>io.wcm.caconfig.extensions</artifactId>
-  <version>1.12.0</version>
+  <version>1.12.2</version>
   <packaging>jar</packaging>
 
   <name>Context-Aware Configuration Extensions for AEM</name>
@@ -48,7 +48,7 @@
     <site.url.module.prefix>caconfig/extensions</site.url.module.prefix>
 
     <!-- Enable reproducible builds -->
-    <project.build.outputTimestamp>2026-08-17T08:52:59Z</project.build.outputTimestamp>
+    <project.build.outputTimestamp>2026-12-14T12:50:59Z</project.build.outputTimestamp>
   </properties>
 
   <dependencies>
@@ -154,7 +154,7 @@
     <dependency>
       <groupId>io.wcm</groupId>
       <artifactId>io.wcm.testing.aem-mock.junit5</artifactId>
-      <version>5.7.4</version>
+      <version>5.8.0</version>
       <scope>test</scope>
     </dependency>
     <dependency>
@@ -306,6 +306,13 @@
           <configuration>
             <excludePackageNames>:</excludePackageNames>
           </configuration>
+        </plugin>
+
+        <!-- Temporary version update for central-publishing-maven-plugin -->
+        <plugin>
+          <groupId>org.sonatype.central</groupId>
+          <artifactId>central-publishing-maven-plugin</artifactId>
+          <version>0.12.0</version>
         </plugin>
 
       </plugins>
